@@ -1,16 +1,16 @@
 # AsideBot · Who saw the answer?
 
-[**Try the two views**](https://asidebot.com/#demo) · [Watch the 25-second simulation](https://asidebot.com/asidebot-two-phones.mp4) · [Open the Telegram demo](https://t.me/AsideBotDemo)
+[**Try the two views**](https://asidebot.com/?via=github-study#demo) · [Watch the 25-second simulation](https://asidebot.com/asidebot-two-phones.mp4) · [Open the Telegram demo](https://t.me/AsideBotDemo)
 
 Mia asks a question in a Telegram group. A screenshot from her phone shows exactly the answer she needed. **How would you know if everyone else saw it too?**
 
-[![Two fictional member screens. Mia and Sam both see the question and the next group message. Only Mia sees the reply about the replay.](member-views.svg)](https://asidebot.com/#demo)
+[![Two fictional member screens. Mia and Sam both see the question and the next group message. Only Mia sees the reply about the replay.](member-views.svg)](https://asidebot.com/?via=github-study#demo)
 
-[AsideBot](https://asidebot.com) reads your Telegram group on its own, and when a member asks something about your group, only that member sees the answer, right in the chat, while everyone else keeps talking.
+[AsideBot](https://asidebot.com/?via=github-study) reads your Telegram group on its own, and when a member asks something about your group, only that member sees the answer, right in the chat, while everyone else keeps talking.
 
 ## A test you can run in a browser
 
-1. Open the [interactive group example](https://asidebot.com/#demo). In **Mia’s view**, tap **How long can I watch the replay?** Her answer says seven days.
+1. Open the [interactive group example](https://asidebot.com/?via=github-study#demo). In **Mia’s view**, tap **How long can I watch the replay?** Her answer says seven days.
 2. Switch to **Another member**. You’re now Sam. Both replay questions and Sam’s comment about the workout are still visible. Neither answer is there.
 3. Switch back to **Mia’s view**. Both replies should be there again.
 
@@ -44,4 +44,4 @@ These checks evaluate the example snapshots. They cannot establish real Telegram
 
 ---
 
-Built by [Alex Bouchard](https://github.com/abouchard11) at [MidnightDev](https://midnightdev.dev) · [Explore AsideBot](https://asidebot.com) · [Try a sample group](https://asidebot.com/demo)
+Built by [Alex Bouchard](https://github.com/abouchard11) at [MidnightDev](https://midnightdev.dev) · [Explore AsideBot](https://asidebot.com/?via=github-study) · [Try a sample group](https://asidebot.com/demo?via=github-study)
